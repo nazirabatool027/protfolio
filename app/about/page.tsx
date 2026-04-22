@@ -7,8 +7,7 @@ import {
   Github,
   Facebook,
 } from "lucide-react";
-import Testimonials from "@/components/Testimonial";
-import PricingSection from "@/components/PricingSection";
+
 
 export default function AboutPage() {
   return (
@@ -33,7 +32,7 @@ export default function AboutPage() {
           <div className="relative group">
             <div className="relative z-10 p-4 bg-[#111111] inline-block">
               <Image
-                src="/images/IMG1.png"
+                src="/images/img.png"
                 alt="Nazira Batool – Frontend Developer"
                 width={420}
                 height={420}
@@ -74,7 +73,7 @@ export default function AboutPage() {
                   href="mailto:nazira@example.com"
                   className="text-emerald-400 hover:underline"
                 >
-                  nazira@example.com
+                  nazirabatool027@gmail.com.com
                 </a>
               </div>
 
@@ -162,11 +161,7 @@ export default function AboutPage() {
           </div>
         </div>
 
-        {/* ================= TESTIMONIALS ================= */}
-        <Testimonials />
-
-        {/* ================= PRICING ================= */}
-        <PricingSection />
+      
 
       </div>
     </section>

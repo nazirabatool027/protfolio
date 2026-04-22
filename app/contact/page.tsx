@@ -88,12 +88,12 @@ const ContactPage = () => {
               <ContactInfoItem
                 icon={<Phone className="text-emerald-500" size={24} />}
                 label="Call Me"
-                value="+92 300 1234567"
+                value="+92 3442309271"
               />
               <ContactInfoItem
                 icon={<Mail className="text-emerald-500" size={24} />}
                 label="Email Me"
-                value="nazirabatool@example.com"
+                value="nazirabatool027@gmail.com"
               />
             </div>
           </div>

@@ -3,7 +3,7 @@
 import React, { useState, useEffect } from "react";
 
 const AnimatedHeadline = () => {
-  const words = [" Frontend Developer", "Designer", "Freelancer"];
+  const words = [" Frontend Developer", "Designer"];
   const [currentWordIndex, setCurrentWordIndex] = useState(0);
 
   useEffect(() => {
